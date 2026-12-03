@@ -23,7 +23,7 @@ jobs:
 #         Optional inputs:
          
           year: 2025                                                                                     # The year for which stats should be retrieved
-          leaderboard: 'https://adventofcode.com/2025/leaderboard/private/view/479842.json'               # The url of the leaderboard from which the data is fetched. Typically your private leaderboard.
+          leaderboard: 'https://adventofcode.com/2026/leaderboard/private/view/479842.json'               # The url of the leaderboard from which the data is fetched. Typically your private leaderboard.
           file: 'README.md'                                                                              # The file that contains the badges
           dayRegex: '(?<=https:\/\/img\.shields\.io\/badge\/day%20📅-)[0-9]+(?=-blue)'                   # Regular expression that finds the content of the day badge iun your file.
           starsRegex: '(?<=https:\/\/img\.shields\.io\/badge\/stars%20⭐-)[0-9]+(?=-yellow)'             # Regular expression that finds the content of the stars badge iun your file.
