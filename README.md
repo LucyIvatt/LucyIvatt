@@ -21,8 +21,8 @@ I'm a Software Engineer at [Quorum Cyber](https://www.quorumcyber.com/). I have 
 
 # 🎄 Advent of Code 2026
 ![](https://img.shields.io/badge/year%20📅-2026-blue)
-![](https://img.shields.io/badge/days%20completed-4-red)
-![](https://img.shields.io/badge/stars%20⭐-9-yellow)
+![](https://img.shields.io/badge/days%20completed-5-red)
+![](https://img.shields.io/badge/stars%20⭐-11-yellow)
 
 
 ## 👩‍💻 What I Do
